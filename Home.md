@@ -1,3 +1,21 @@
-# TextraTypist Wiki
+Welcome to the TextraTypist wiki!
 
-Not much here yet! You may want to see [the Typing-Label wiki](https://github.com/rafaskb/typing-label/wiki) for now.
+# Table of Contents
+- [**Usage Examples**](https://github.com/tommyettinger/textratypist/wiki/Examples)
+  - [**Basic Example**](https://github.com/tommyettinger/textratypist/wiki/Examples#basic-example)
+  - [**Using Tokens**](https://github.com/tommyettinger/textratypist/wiki/Examples#using-tokens)
+  - [**Using Variables**](https://github.com/tommyettinger/textratypist/wiki/Examples#using-variables)
+  - [**Listening to Events**](https://github.com/tommyettinger/textratypist/wiki/Examples#listening-to-events)
+- [**Tokens**](https://github.com/tommyettinger/textratypist/wiki/Tokens)
+  - [**Colors**](https://github.com/tommyettinger/textratypist/wiki/Tokens#colors)
+  - [**Text Speed**](https://github.com/tommyettinger/textratypist/wiki/Tokens#text-speed)
+  - [**Special Effects**](https://github.com/tommyettinger/textratypist/wiki/Tokens#special-effects)
+  - [**Default Tokens**](https://github.com/tommyettinger/textratypist/wiki/Tokens#default-tokens)
+  - [**Runtime Events**](https://github.com/tommyettinger/textratypist/wiki/Tokens#runtime-events)
+  - [**Variables**](https://github.com/tommyettinger/textratypist/wiki/Tokens#variables)
+  - [**Others**](https://github.com/tommyettinger/textratypist/wiki/Tokens#others)
+  - [**Complete List**](https://github.com/tommyettinger/textratypist/wiki/Tokens#combining-effects)
+  - [**Combining Effects**](https://github.com/tommyettinger/textratypist/wiki/Tokens#combining-effects)
+  - [**Custom Effects**](https://github.com/tommyettinger/textratypist/wiki/Tokens#custom-effects)
+- [**Fine Tuning**](https://github.com/tommyettinger/textratypist/wiki/Fine-Tuning)
+- [**Known Issues**](https://github.com/tommyettinger/textratypist/wiki/Known-Issues)
