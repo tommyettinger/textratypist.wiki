@@ -22,6 +22,13 @@
   - [Heartbeat](#heartbeat)
   - [Squash](#squash)
   - [Carousel](#carousel)
+  - [Scale](#scale)
+  - [Rotate](#rotate)
+  - [Highlight](#highlight)
+  - [Stylist](#stylist)
+  - [Attention](#attention)
+  - [Link](#link)
+  - [Trigger](#trigger)
 - [Default Tokens](#default-tokens)
 - [Runtime Events](#runtime-events)
 - [Variables](#variables)
@@ -317,17 +324,6 @@ Resizes text both horizontally and vertically in a rhythmic tempo (two beats, th
 > - **frequency**: How frequently the wave pattern repeats, defaults to 1.
 
 
-### SQUASH
-
-![effect-squash](https://user-images.githubusercontent.com/12948924/169717469-19a3185d-8c2d-4a92-9e87-45f4c5e9e2ac.gif)
-
-Vertically scales down the text partially, and horizontally scales it outwards, before returning to full height and normal width.
-
-> **Usage:** `{SQUASH=intensity;elastic}`, or just `{SQUASH}`
-> - **intensity**: How fast the glyphs should squash, defaults to 0.25 (rather slow).
-> - **elastic**: True if the returning should have an elastic "bouncy" movement; defaults to false.
-
-
 ### CAROUSEL
 
 ![effect-carousel](https://user-images.githubusercontent.com/12948924/169717573-95f9d0e8-8774-412b-8e30-3d1c9f06ce3b.gif)
@@ -336,6 +332,27 @@ Scales the text horizontally and inverses it to appear to be spinning in place.
 
 > **Usage:** `{CAROUSEL=frequency}`, or just `{CAROUSEL}`
 > - **frequency**: How frequently the carousel pattern repeats, defaults to 1.
+
+
+### SCALE
+
+(No image yet.)
+
+Permanently scales the text by the given amount, either giving one value to scale uniformly, or two values to scale x and y independently. Note that this doesn't round to multiples of 25% like the `[%125]` style of sizing tag, and you can use arbitrary scales.
+
+> **Usage:** `{SCALE=x,y}`, or `{SCALE=both}`
+> - **x**: A multiplier for the width of the text; defaults to 1 if no parameters are given.
+> - **y**: A multiplier for the height of the text; defaults to 2 if no parameters are given, or if exactly one parameter is given, then this will be the same as x.
+
+
+### ROTATE
+
+(No image yet.)
+
+Permanently rotates the text by the given amount in degrees.
+
+> **Usage:** `{ROTATE=rotation}`, or `{ROTATE}`
+> - **rotation**: A counter-clockwise rotation in degrees; defaults to 90 if no parameters are given.
 
 ----
 
