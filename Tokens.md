@@ -57,9 +57,12 @@ TypingLabel label = new TypingLabel(text, skin);
 Color tokens change the text color from that point forward. Use **`{CLEARCOLOR}`** to reset the text color, white by default.
 
 > **Usage:** `{COLOR=name}` or `{COLOR=#hexcode}`
-> - **name**: Sets the color of the text to the given name. [See accepted values](https://github.com/libgdx/libgdx/blob/master/gdx/src/com/badlogic/gdx/graphics/Colors.java).
->   - Color names should usually not contain punctuation or be the same as a style name, but if they do, you can start a name with `|` to ensure the name refers to a color, rather than a style.
->   - There are some extra possibilities with naming if you use a library like [SquidSquad](https://github.com/yellowstonegames/SquidSquad), which allows describing colors like "lighter dull red orange".
+> - **name**: Sets the color of the text to the given name. [See accepted values](https://tommyettinger.github.io/textratypist/ColorTableHue.html).
+>   - Color names should usually not contain punctuation or be the same as a style name, but if they do, you can start a name with `|` to ensure the name refers to a color, rather than a style. Color names are case-sensitive, and sometimes a lowercase name refers to a different value than an UPPERCASE name.
+>   - You can describe colors by mixing two or more names, such as "blue green", and can also add in descriptors, colors like "lighter dull red orange".
+>   - The main descriptors are "light", "dark", "rich", and "dull". The first two affect lightness, the last two affect saturation.
+>   - There are other descriptors that combine two main descriptors; "bright", "pale", "deep", and "weak". The first two are lighter, the second two are darker, "bright" and "deep" increase saturation, while "pale" and "weak" reduce saturation.
+>   - You can add suffixes to these descriptors: "er", "est", and "most" make the effect stronger, strongest, and... strongmost. Effectively just putting on more letters makes the descriptor more powerful; the actual letters you use don't matter. Note that "pale" becomes "paler", "palest", and "palemost" (or equivalently here, "palemax"), rather than "paleer" and "paleest".
 > - **hexcode**: Sets the color of the text to the given hex code. Accepted formats are #RRGGBBAA, where AA is optional and defaults to 0xFF.
 
 **Note:** Color tokens are just another way of using [libGDX's Color Markup Language](https://github.com/libgdx/libgdx/wiki/Color-Markup-Language), and can be replaced by regular markup tokens if you want.
@@ -353,6 +356,22 @@ Permanently rotates the text by the given amount in degrees.
 
 > **Usage:** `{ROTATE=rotation}`, or `{ROTATE}`
 > - **rotation**: A counter-clockwise rotation in degrees; defaults to 90 if no parameters are given.
+
+
+### HIGHLIGHT
+
+(No image yet.)
+
+When the mouse is over the affected text, either the glyph under the mouse cursor or all of the affected text will change in a rainbow pattern.
+
+> **Usage:** `{HIGHLIGHT=basecolor,distance;frequency;saturation;lightness;all}`, or just `{HIGHLIGHT}`
+> - **basecolor**: The color to use when the rainbow is not taking effect; the default is white.
+> - **distance**: How extensive the rainbow effect should be; the default is 1.
+> - **frequency**: How frequently the color pattern should move through the text; the default is 1.
+> - **saturation**: Color saturation; the default is 1.
+> - **lightness**: Color lightness, defaults to 0.5. This uses HSL, so if lightness is 1, the only color is white, and if lightness is 0, the only color is black. 0.5 is where the "boldest" colors are.
+> - **all**: If true, all of the text will change to the rainbow if any glyph is under the cursor, or if false, only the glyph under the cursor will change. The default is false (affecting only one glyph).
+
 
 ----
 
